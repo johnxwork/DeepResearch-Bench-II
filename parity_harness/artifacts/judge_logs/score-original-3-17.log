@@ -1,0 +1,9 @@
+Reading markdown report: /workspace/output.md
+Total 90 rubrics split into 2 batches
+Using judge model: openai/gemini-2.5-pro
+Running batch 1/2...
+Running batch 2/2...
+Final Score: 0.4000
+Blocked Rate: 0.0000
+
+✓ Verification finished.

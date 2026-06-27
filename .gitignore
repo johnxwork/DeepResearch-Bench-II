@@ -40,3 +40,7 @@ report/*/
 
 # UV lock
 uv.lock
+
+# Keep the committed parity proof bundle (judge logs + driver log are evidence)
+!parity_harness/artifacts/
+!parity_harness/artifacts/**

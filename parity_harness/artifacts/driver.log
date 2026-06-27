@@ -1,0 +1,92 @@
+[gen] original r1 idx9 bytes=14306
+[score] original r1 idx9 = 0.714286
+[gen] original r2 idx9 bytes=14368
+[score] original r2 idx9 = 0.793651
+[gen] original r3 idx9 bytes=0
+[score] original r3 idx9 = None
+[reuse] harbor r1 idx9 bytes=15307
+[score] harbor r1 idx9 = 0.761905
+[gen] harbor r2 idx9 bytes=11120
+[score] harbor r2 idx9 = 0.761905
+[gen] harbor r3 idx9 bytes=10499
+[score] harbor r3 idx9 = 0.253968
+=== idx9 parity: original=[0.714286, 0.793651, None] harbor=[0.761905, 0.761905, 0.253968] overlap=True ===
+[gen] original r1 idx13 bytes=0
+[score] original r1 idx13 = None
+[gen] original r2 idx13 bytes=16444
+[score] original r2 idx13 = 0.598425
+[gen] original r3 idx13 bytes=24680
+[score] original r3 idx13 = 0.700787
+[reuse] harbor r1 idx13 bytes=31804
+[score] harbor r1 idx13 = 0.669291
+[gen] harbor r2 idx13 bytes=0
+[score] harbor r2 idx13 = None
+[gen] harbor r3 idx13 bytes=0
+[score] harbor r3 idx13 = None
+=== idx13 parity: original=[None, 0.598425, 0.700787] harbor=[0.669291, None, None] overlap=True ===
+[gen] original r1 idx17 bytes=16894
+[score] original r1 idx17 = 0.333333
+[gen] original r2 idx17 bytes=15701
+[score] original r2 idx17 = 0.355556
+[gen] original r3 idx17 bytes=19741
+[score] original r3 idx17 = 0.4
+[reuse] harbor r1 idx17 bytes=20035
+[score] harbor r1 idx17 = 0.355556
+[gen] harbor r2 idx17 bytes=22299
+[score] harbor r2 idx17 = 0.377778
+[gen] harbor r3 idx17 bytes=16683
+[score] harbor r3 idx17 = 0.288889
+=== idx17 parity: original=[0.333333, 0.355556, 0.4] harbor=[0.355556, 0.377778, 0.288889] overlap=True ===
+[gen] original r1 idx5 bytes=23286
+[score] original r1 idx5 = 0.25
+[have] original r1 idx9 = 0.714286
+[have] original r2 idx9 = 0.793651
+[gen] original r3 idx9 bytes=13239
+[score] original r3 idx9 = 0.746032
+[have] harbor r1 idx9 = 0.761905
+[have] harbor r2 idx9 = 0.761905
+[have] harbor r3 idx9 = 0.253968
+=== idx9 parity: original=[0.714286, 0.793651, 0.746032] harbor=[0.761905, 0.761905, 0.253968] overlap=True ===
+[gen] original r1 idx13 bytes=0
+[score] original r1 idx13 = None
+[have] original r2 idx13 = 0.598425
+[have] original r3 idx13 = 0.700787
+[have] harbor r1 idx13 = 0.669291
+[gen] harbor r2 idx13 bytes=0
+[score] harbor r2 idx13 = None
+[gen] harbor r3 idx13 bytes=24183
+[score] harbor r3 idx13 = 0.637795
+=== idx13 parity: original=[None, 0.598425, 0.700787] harbor=[0.669291, None, 0.637795] overlap=True ===
+[have] original r1 idx17 = 0.333333
+[have] original r2 idx17 = 0.355556
+[have] original r3 idx17 = 0.4
+[have] harbor r1 idx17 = 0.355556
+[have] harbor r2 idx17 = 0.377778
+[have] harbor r3 idx17 = 0.288889
+=== idx17 parity: original=[0.333333, 0.355556, 0.4] harbor=[0.355556, 0.377778, 0.288889] overlap=True ===
+[have] original r1 idx5 = 0.25
+[gen] original r2 idx5 bytes=27039
+[score] original r2 idx5 = 0.208333
+[gen] original r3 idx5 bytes=30417
+[score] original r3 idx5 = 0.3125
+[gen] harbor r1 idx5 bytes=21600
+[score] harbor r1 idx5 = 0.25
+[gen] harbor r2 idx5 bytes=24278
+[score] harbor r2 idx5 = 0.270833
+[gen] harbor r3 idx5 bytes=0
+[score] harbor r3 idx5 = None
+=== idx5 parity: original=[0.25, 0.208333, 0.3125] harbor=[0.25, 0.270833, None] overlap=True ===
+[gen] original r1 idx1 bytes=27185
+[score] original r1 idx1 = 0.586207
+[gen] original r2 idx1 bytes=23352
+[score] original r2 idx1 = 0.551724
+[gen] original r3 idx1 bytes=23769
+[score] original r3 idx1 = 0.568966
+[reuse] harbor r1 idx1 bytes=24055
+[score] harbor r1 idx1 = 0.568966
+[gen] harbor r2 idx1 bytes=27485
+[score] harbor r2 idx1 = 0.603448
+[gen] harbor r3 idx1 bytes=13609
+[score] harbor r3 idx1 = 0.206897
+=== idx1 parity: original=[0.586207, 0.551724, 0.568966] harbor=[0.568966, 0.603448, 0.206897] overlap=True ===
+DRIVER_DONE stop=False
