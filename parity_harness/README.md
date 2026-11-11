@@ -103,3 +103,36 @@ original r1, idx-13 Harbor r2, idx-5 Harbor r3) — the agent terminated without
 `/workspace/output.md`. They are recorded as `null` in `results.json` rather than scored.
 Treating an empty report as `0.0` instead would only *lower* both sides symmetrically and
 does not change any range-overlap verdict; every case still has ≥2 scored runs per side.
+
+## Official-evaluator re-score — `official_rescore.py`
+
+Re-grades the 27 saved non-empty reports in `artifacts/reports/` with the **unmodified**
+upstream `run_evaluation.py` + `aggregate_scores.py` at the pinned commit `ffdff61`, and
+compares each report's official score with the `run_test.py` score in `results.json`. No new
+research runs; the 3 empty outputs are listed separately, not scored. Cost: 53 judge
+requests (plus upstream's retries on invalid responses).
+
+```bash
+git clone https://github.com/imlrz/DeepResearch-Bench-II.git upstream
+git -C upstream checkout ffdff6153ed1b76d87ff46ee371f3e061268aec6
+pip install requests   # upstream's only runtime dependency for markdown reports
+
+# Free: stage reports, verify pins/rubrics, and compare judge prompts byte for byte
+python parity_harness/official_rescore.py --upstream upstream \
+  --run-test <adapters>/src/deepresearch-bench/src/deepresearch_bench/task-template/tests/run_test.py --dry-run
+
+# Native Gemini API (same transport as upstream)
+GEMINI_API_KEY=... python parity_harness/official_rescore.py --upstream upstream --backend google
+# or the parity gateway's OpenAI-compatible endpoint (the transport the recorded scores used)
+OPENAI_API_KEY=... python parity_harness/official_rescore.py --upstream upstream \
+  --backend openai --base-url <gateway>/v1
+
+# Re-run only reports that upstream recorded as errors
+python parity_harness/official_rescore.py --upstream upstream --backend google --retry-errors
+```
+
+Upstream's `GeminiClient` POSTs `{model, contents}` with a Bearer token to `GEMINI_API_URL`.
+The script starts a local relay on `127.0.0.1` that forwards those requests to the chosen
+backend, so upstream's code runs unchanged. Output goes to `artifacts/official_rescore/`:
+`result.jsonl` (upstream's raw output), `agg_scores_*.csv` (upstream's aggregation),
+`compare.csv` and `compare.md` (per-report official vs `run_test.py`).
