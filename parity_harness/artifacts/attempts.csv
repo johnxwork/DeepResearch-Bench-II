@@ -1,0 +1,35 @@
+idx,side,run,attempt,source,report_bytes,status,run_test_score,kept_in_results_json,report_file,judge_log,driver_log_line
+9,original,1,1,generated,14306,scored,0.714286,yes,reports/p-original-r1-9.md,judge_logs/score-original-1-9.log,1
+9,original,2,1,generated,14368,scored,0.793651,yes,reports/p-original-r2-9.md,judge_logs/score-original-2-9.log,3
+9,original,3,1,generated,0,empty report (not scored),,no (superseded by a later attempt),,,5
+9,harbor,1,1,reused report from an earlier run (not in driver.log),15307,scored,0.761905,yes,reports/p-harbor-r1-9.md,judge_logs/score-harbor-1-9.log,7
+9,harbor,2,1,generated,11120,scored,0.761905,yes,reports/p-harbor-r2-9.md,judge_logs/score-harbor-2-9.log,9
+9,harbor,3,1,generated,10499,scored,0.253968,yes,reports/p-harbor-r3-9.md,judge_logs/score-harbor-3-9.log,11
+13,original,1,1,generated,0,empty report (not scored),,no (superseded by a later attempt),,,14
+13,original,2,1,generated,16444,scored,0.598425,yes,reports/p-original-r2-13.md,judge_logs/score-original-2-13.log,16
+13,original,3,1,generated,24680,scored,0.700787,yes,reports/p-original-r3-13.md,judge_logs/score-original-3-13.log,18
+13,harbor,1,1,reused report from an earlier run (not in driver.log),31804,scored,0.669291,yes,reports/p-harbor-r1-13.md,judge_logs/score-harbor-1-13.log,20
+13,harbor,2,1,generated,0,empty report (not scored),,no (superseded by a later attempt),,,22
+13,harbor,3,1,generated,0,empty report (not scored),,no (superseded by a later attempt),,,24
+17,original,1,1,generated,16894,scored,0.333333,yes,reports/p-original-r1-17.md,judge_logs/score-original-1-17.log,27
+17,original,2,1,generated,15701,scored,0.355556,yes,reports/p-original-r2-17.md,judge_logs/score-original-2-17.log,29
+17,original,3,1,generated,19741,scored,0.4,yes,reports/p-original-r3-17.md,judge_logs/score-original-3-17.log,31
+17,harbor,1,1,reused report from an earlier run (not in driver.log),20035,scored,0.355556,yes,reports/p-harbor-r1-17.md,judge_logs/score-harbor-1-17.log,33
+17,harbor,2,1,generated,22299,scored,0.377778,yes,reports/p-harbor-r2-17.md,judge_logs/score-harbor-2-17.log,35
+17,harbor,3,1,generated,16683,scored,0.288889,yes,reports/p-harbor-r3-17.md,judge_logs/score-harbor-3-17.log,37
+5,original,1,1,generated,23286,scored,0.25,yes,reports/p-original-r1-5.md,judge_logs/score-original-1-5.log,40
+9,original,3,2,generated,13239,scored,0.746032,yes,reports/p-original-r3-9.md,judge_logs/score-original-3-9.log,44
+13,original,1,2,generated,0,empty report (not scored),,yes,,,50
+13,harbor,2,2,generated,0,empty report (not scored),,yes,,,55
+13,harbor,3,2,generated,24183,scored,0.637795,yes,reports/p-harbor-r3-13.md,judge_logs/score-harbor-3-13.log,57
+5,original,2,1,generated,27039,scored,0.208333,yes,reports/p-original-r2-5.md,judge_logs/score-original-2-5.log,68
+5,original,3,1,generated,30417,scored,0.3125,yes,reports/p-original-r3-5.md,judge_logs/score-original-3-5.log,70
+5,harbor,1,1,generated,21600,scored,0.25,yes,reports/p-harbor-r1-5.md,judge_logs/score-harbor-1-5.log,72
+5,harbor,2,1,generated,24278,scored,0.270833,yes,reports/p-harbor-r2-5.md,judge_logs/score-harbor-2-5.log,74
+5,harbor,3,1,generated,0,empty report (not scored),,yes,,,76
+1,original,1,1,generated,27185,scored,0.586207,yes,reports/p-original-r1-1.md,judge_logs/score-original-1-1.log,79
+1,original,2,1,generated,23352,scored,0.551724,yes,reports/p-original-r2-1.md,judge_logs/score-original-2-1.log,81
+1,original,3,1,generated,23769,scored,0.568966,yes,reports/p-original-r3-1.md,judge_logs/score-original-3-1.log,83
+1,harbor,1,1,reused report from an earlier run (not in driver.log),24055,scored,0.568966,yes,reports/p-harbor-r1-1.md,judge_logs/score-harbor-1-1.log,85
+1,harbor,2,1,generated,27485,scored,0.603448,yes,reports/p-harbor-r2-1.md,judge_logs/score-harbor-2-1.log,87
+1,harbor,3,1,generated,13609,scored,0.206897,yes,reports/p-harbor-r3-1.md,judge_logs/score-harbor-3-1.log,89
